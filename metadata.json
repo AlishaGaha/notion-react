@@ -1,0 +1,6 @@
+{
+  "name": "Acme Docs",
+  "description": "All-in-one workspace for notes, project tracking, company wikis, meeting notes, tasks, calendar, and AI assistance.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
